@@ -1,10 +1,10 @@
 # Ghana information-adaptive imaging: synthetic mathematical benchmarks
 
-Release candidate: 0.1.0-rc1. Companion code for a manuscript in preparation.
+Release candidate: 0.1.0-rc1. Companion code for a manuscript submitted to OPSEARCH on December 16, 2026.
 
 ## Scope
 
-This repository accompanies *Information-Adaptive Equity-Aware Allocation of Mobile Diagnostic Imaging Resources under Correlated Infrastructure Uncertainty: Theory and Evidence from Ghana*.
+This repository accompanies *Budget-Constrained Information Acquisition for Equity-Aware Mobile Diagnostic Imaging Allocation under Correlated Infrastructure Uncertainty*.
 
 The package contains seven synthetic R implementations and 23 reference CSV tables. It does not contain Ghana facility data, clinical optimization records, frozen clinical policies or the Stage 10E mixed clinical/synthetic benchmark.
 
@@ -36,4 +36,6 @@ The standalone local release candidate passed all seven scripts and all 23 table
 
 ## Rights and citation
 
-The repository is publicly posted at the corresponding author's request. No open-source license is granted by this candidate. Software authorship metadata and licensing remain subject to confirmation; clinical data redistribution rights and full portability are unresolved. See `CITATION.cff` for provisional software citation metadata. No journal acceptance or Zenodo DOI is asserted.
+The repository is publicly posted at the corresponding author's request. No open-source license is granted by this candidate. Software authorship metadata and licensing remain subject to confirmation; clinical data redistribution rights and full portability are unresolved. See `CITATION.cff` for provisional software citation metadata. The manuscript has been submitted as a Theoretical Article; editorial assignment, peer review and acceptance are not confirmed.
+
+Software archive DOI supplied by the corresponding author: https://doi.org/10.5281/zenodo.25282308 (public availability not independently confirmed). The original software snapshot is preserved at commit `b20c4d8fd2a24a1ef72ac818defc2878b4438ad4`. This documentation update does not change the validated code or numerical references.
