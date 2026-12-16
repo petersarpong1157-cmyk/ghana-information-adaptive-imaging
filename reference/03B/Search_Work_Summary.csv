@@ -1,0 +1,3 @@
+"method","nodes","pruned","unique_queries","oracle_requests","tightened","bound_audits"
+"monotone_BB",536,98,815,1206,0,352
+"pair_bound_BB",536,98,815,1206,32,352

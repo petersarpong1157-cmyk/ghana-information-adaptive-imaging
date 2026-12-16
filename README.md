@@ -1,19 +1,39 @@
-# Ghana information-adaptive imaging
+# Ghana information-adaptive imaging: synthetic mathematical benchmarks
 
-Synthetic mathematical benchmarks accompanying the research project **Information-Adaptive Equity-Aware Allocation of Mobile Diagnostic Imaging Resources under Correlated Infrastructure Uncertainty: Theory and Evidence from Ghana** (manuscript in preparation).
+Release candidate: 0.1.0-rc1. Companion code for a manuscript in preparation.
 
 ## Scope
 
-This repository is being initialized for the validated synthetic benchmark package. The local candidate contains seven R implementations and 23 reference CSV tables, covering information complementarity, certified information search, scenario-conflict bounds, block relaxation and comparative computational benchmarks.
+This repository accompanies *Information-Adaptive Equity-Aware Allocation of Mobile Diagnostic Imaging Resources under Correlated Infrastructure Uncertainty: Theory and Evidence from Ghana*.
 
-The candidate passed isolated local replay of all seven implementations and reconciliation of all 23 tables. These checks do not constitute independent cross-platform validation or end-to-end reproduction of the Ghana clinical allocation pipeline.
+The package contains seven synthetic R implementations and 23 reference CSV tables. It does not contain Ghana facility data, clinical optimization records, frozen clinical policies or the Stage 10E mixed clinical/synthetic benchmark.
 
-## Repository status
+## Execution
 
-Initial setup: the benchmark scripts, numerical references and standalone runner are pending transfer from the verified local archive. Once they are present, execute `Rscript --vanilla run_synthetic.R` from the repository root.
+Use R and its standard packages. From the repository root:
 
-## Data and rights
+```sh
+Rscript --vanilla run_synthetic.R
+```
 
-No Ghana facility-level inputs, clinical optimization records, frozen clinical policy records or private computational checkpoints are included in this initial setup. The clinical data rights and full pipeline portability remain under review.
+The runner creates a temporary workspace, executes the seven stages in separate R processes and reconciles 23 tables with the bundled references. Numeric tolerance is 1e-9 times max(1, abs(reference)); machine-dependent timing columns are excluded. The reference timings are descriptive, not performance guarantees.
 
-The repository is public at the corresponding author's request. No open-source license is granted at this stage; software authorship and licensing metadata remain subject to confirmation. No journal acceptance or Zenodo DOI is asserted.
+| Stage | Purpose | Reference tables |
+|---|---|---:|
+| 02A | Exact information benchmarks | 4 |
+| 02B | Complementarity analysis | 5 |
+| 03A | Higher-order information and counterexamples | 3 |
+| 03B | Certified information search | 2 |
+| 03C | Block-relaxation bounds | 2 |
+| 04A | Selective block search | 2 |
+| 04B | Larger benchmarks | 5 |
+
+## Validation and integrity
+
+The standalone local release candidate passed all seven scripts and all 23 table comparisons. The complete study separately reproduced designated private statistical and frozen-policy outputs (10 scripts and 33 tables in total). These checks are not independent cross-platform or end-to-end clinical reproduction.
+
+`MANIFEST_SHA256.csv` records the byte sizes and SHA-256 fingerprints of the packaged files, excluding the manifest itself. `Code_Provenance.csv` identifies the validated source copies.
+
+## Rights and citation
+
+The repository is publicly posted at the corresponding author's request. No open-source license is granted by this candidate. Software authorship metadata and licensing remain subject to confirmation; clinical data redistribution rights and full portability are unresolved. See `CITATION.cff` for provisional software citation metadata. No journal acceptance or Zenodo DOI is asserted.

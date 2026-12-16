@@ -1,0 +1,5 @@
+"method","nodes","pruned","unique_queries","local_evals","block_calls","bound_audits","sum_case_median_seconds"
+"block_bound_BB",2612,573,2316,880043,1873,1873,39.9299999999348
+"monotone_BB",3780,585,3472,0,0,2469,0.489999999932479
+"pair_bound_BB",3742,585,3434,0,0,2450,3.28000000008615
+"selective_BB",2612,573,2316,837147,1583,1873,37.0699999999488

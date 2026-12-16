@@ -1,0 +1,4 @@
+workspace/
+*.Rhistory
+.RData
+.Rproj.user/

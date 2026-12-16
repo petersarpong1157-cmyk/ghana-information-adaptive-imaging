@@ -1,0 +1,5 @@
+"method","search_seconds","audit_seconds","block_seconds","skipped","nodes","pruned","unique_queries","oracle_requests","tightened","block_tightened","local_evals","block_count","block_calls","bound_audits"
+"block_bound_BB",2.78999999997905,0,2.21999999991385,0,472,105,768,1142,32,94,45519,7600,327,327
+"monotone_BB",0.0400000000372529,0,0,0,536,98,815,1206,0,0,0,0,0,352
+"pair_bound_BB",0.42000000004191,0.0200000000186265,0,0,536,98,815,1206,32,0,0,0,0,352
+"selective_BB",2.09999999991851,0.0400000000372529,1.63000000012107,87,472,105,768,1142,32,93,36277,5484,240,327

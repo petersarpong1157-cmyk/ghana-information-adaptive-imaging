@@ -1,0 +1,4 @@
+Public repository visibility authorized by the corresponding author.
+Software authorship and coauthor release permissions remain to be confirmed.
+No open-source license is granted; proposed MIT license is not yet approved.
+Only the seven synthetic scripts and 23 synthetic reference tables are included. No private clinical inputs or checkpoints are released.

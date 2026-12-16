@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If citing this candidate, please cite the software after its approved release."
+title: "Ghana information-adaptive imaging: synthetic mathematical benchmarks"
+type: software
+version: 0.1.0-rc1
+authors:
+  - family-names: Sarpong
+    given-names: Peter
+    orcid: "https://orcid.org/0009-0000-0871-8285"
+  - family-names: Boateng
+    given-names: Charity Antwiwaa
+  - family-names: Kwarteng
+    given-names: Pokuaah Doris
